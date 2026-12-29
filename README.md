@@ -22,6 +22,16 @@
   <img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="MIT License">
 </p>
 
+## 🎬 Yapım videosu / Making-of video
+
+[![Autograd Tetris — 3 dakikalık yapım videosu](https://github.com/Edipcm-hash/Autograd-Tetris/releases/download/v1.0/video-thumbnail.png)](https://github.com/Edipcm-hash/Autograd-Tetris/releases/download/v1.0/Autograd-Tetris-Yapim-Videosu-1080p.mp4)
+
+**TR:** Oyunun ve botun nasıl yapıldığını anlatan 3 dakikalık video: Türkçe seslendirme, gömülü Türkçe altyazı, gerçek ekran görüntüleri ve kod parçaları.  
+[▶ Videoyu izle / indir — MP4, 1080p, 30 MB](https://github.com/Edipcm-hash/Autograd-Tetris/releases/download/v1.0/Autograd-Tetris-Yapim-Videosu-1080p.mp4) · [Altyazı (SRT)](https://github.com/Edipcm-hash/Autograd-Tetris/releases/download/v1.0/Autograd-Tetris-Yapim-Videosu.tr.srt)
+
+**EN:** A 3-minute making-of with Turkish voice-over, burned-in Turkish subtitles, real screenshots and code snippets.  
+[▶ Watch / download — MP4, 1080p, 30 MB](https://github.com/Edipcm-hash/Autograd-Tetris/releases/download/v1.0/Autograd-Tetris-Yapim-Videosu-1080p.mp4) · [Subtitles (SRT)](https://github.com/Edipcm-hash/Autograd-Tetris/releases/download/v1.0/Autograd-Tetris-Yapim-Videosu.tr.srt)
+
 ---
 
 ## 🇹🇷 Türkçe
@@ -276,7 +286,7 @@ Tests were run on a real Android device (Pixel 10 Pro XL, Android 17) and with t
 
 | Test | Result / Sonuç |
 |---|---|
-| Bot simulation — 16 seeds × 12,000 pieces | **192,000 pieces, 0 deaths** / **192.000 parça, 0 ölüm** |
+| Bot simulation — 16 seeds × 12,000 pieces | **192,000 pieces, 0 deaths**; avg score **132,860,384**, 263.2 s / **192.000 parça, 0 ölüm**; ort. **132.860.384**, 263,2 sn |
 | 10M target run (device) | Target passed in **142 s**; the run ended at **10,021,622** / Hedef **142 sn**'de aşıldı; koşu **10.021.622** ile bitti |
 | AUTO ∞ (device, single game) | Screen: **1,257,068**; long run reached **121,436,612**; `games=1` (0 deaths) / Ekran: **1.257.068**; uzun koşu **121.436.612**'ye ulaştı; `games=1` (0 ölüm) |
 | Stored high score / Kayıtlı rekor | **178,755,998** (`Long`, device) |
