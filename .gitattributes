@@ -1,0 +1,9 @@
+# Normalize line endings for a repo shared between Windows, macOS and Linux.
+* text=auto eol=lf
+
+# Windows scripts
+*.bat text eol=crlf
+
+# Binary assets
+*.png binary
+*.jar binary
